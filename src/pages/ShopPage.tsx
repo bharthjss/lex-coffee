@@ -1,9 +1,9 @@
 import { Link, useLocation } from 'react-router-dom';
 import { ChevronRight } from 'lucide-react';
 
-export default function ShopPage() {
+export default function ShopPage({ category: categoryProp }: { category?: string }) {
   const location = useLocation();
-  const category = location.pathname.split('/').pop() || 'shop';
+  const category = categoryProp || location.pathname.split('/').pop() || 'shop';
   
   // Base products
   const products = [
@@ -123,7 +123,7 @@ export default function ShopPage() {
                     2
                 </div>
                 <div className="border border-gray-300 w-10 h-10 flex items-center justify-center bg-white text-[#7FBBA1] border-l-0 cursor-pointer hover:bg-gray-50">
-                    &rarr;
+                    {'\u2192'}
                 </div>
             </div>
         </div>
