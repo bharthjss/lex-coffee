@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #80c2af;
+  --color-brand-light: #DCEBE5;
+  --color-brand-dark: #2B201F;
+
+  --font-sans: 'Josefin Sans', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply antialiased text-gray-800 bg-white;
+    font-family: var(--font-sans);
+  }
+}

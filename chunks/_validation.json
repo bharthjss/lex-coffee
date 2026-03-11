@@ -1,0 +1,12 @@
+{
+  "errors": [],
+  "warnings": [],
+  "principles_met": true,
+  "stats": {
+    "total_sections": 13,
+    "total_tokens": 49014,
+    "avg_tokens": 3770,
+    "max_tokens": 11220,
+    "min_tokens": 399
+  }
+}
